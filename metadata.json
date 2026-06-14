@@ -1,0 +1,6 @@
+{
+  "name": "Physics Pulse",
+  "description": "A modern, professional LMS and tuition portal for Physics Pulse Edexcel Physics Tuition, featuring automated OTP verification, dynamic video watermarks, manual payment uploads, and an advanced admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
